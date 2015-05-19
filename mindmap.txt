@@ -1,0 +1,23 @@
+ActionDB
+	Parser
+		Patterns
+			Configuration
+				Grammar
+					YAML
+					PEG
+						parser node syntax
+					Pattern template
+				AST
+					pattern
+					pattern template
+					parser node
+		Data structures
+			Trie
+			Suffix array
+			"Regexp"
+			Hybrid solution
+		Performance measurement
+	Pattern repository
+		Local
+		Global
+	Correlation
