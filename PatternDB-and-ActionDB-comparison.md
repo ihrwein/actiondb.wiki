@@ -44,7 +44,7 @@
 
 ## Correlation
 * simpler pattern file format (JSON over XML)
-* correlation context definition is independent from parsing
+* correlation context definition is independent from parsing (but parsing is required, we need the uuids)
 * messages can be grouped into contexts by their type and specific context-id (a template string)
 * a context can be opened by a specific message type
 * a context can be closed by meeting one of the following conditions
