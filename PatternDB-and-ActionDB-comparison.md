@@ -53,4 +53,5 @@
  * global timeout on the context
  * timeout, which can be renewed by newer messages
 * milisec resolution in timeouts
+* generated messages can be fed back to the same ActionDB instance - no more layering
 
